@@ -1,7 +1,8 @@
 # Deepal HU Translate — рабочий контекст проекта
 
 Оперативный статус. История — в `CHANGELOG.md`,
-шаги — в `WORKFLOW.md`.
+шаги — в `WORKFLOW.md`, канон для AI-агентов (инварианты, гейты,
+релизы) — в `AGENTS.md`.
 
 ## _-разрывы WT_TinnoveSmartScene (24.10) — IntroductionDialog: `_` = РАЗДЕЛИТЕЛЬ СТРАНИЦЫ, а не подгонка переноса
 
